@@ -1,0 +1,2 @@
+# The root .gitignore excludes *.csv; the extract is a HW7 deliverable (source/ stays ignored)
+!growth_extract.csv
