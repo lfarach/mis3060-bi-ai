@@ -40,6 +40,8 @@ hw07/
 
 ## How to run
 
+data/source/ is not in the repo (the root .gitignore excludes raw CSVs). To run the scripts, copy the Wildcat source CSVs (fact_portfolio_snapshot, fact_transactions, fact_fees, dim_client, dim_advisor, dim_date) into data/source/.
+
 From the `hw07/` folder (Python 3 with pandas; matplotlib is only needed for the prototypes):
 
 ```bash
